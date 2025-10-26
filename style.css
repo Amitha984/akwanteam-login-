@@ -1,0 +1,28 @@
+:root{
+  --bg:#f3f6fb;
+  --card:#ffffff;
+  --accent:#2563eb;
+  --muted:#6b7280;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+body{background:var(--bg);min-height:100vh;display:grid;place-items:center;padding:24px}
+
+.page{width:100%;max-width:420px}
+
+.card{background:var(--card);border-radius:14px;padding:28px;box-shadow:0 10px 30px rgba(16,24,40,0.08);}
+
+.brand{color:var(--accent);font-size:20px;margin-bottom:6px}
+.card h2{font-size:18px;color:#111827;margin-bottom:14px}
+
+.form{display:flex;flex-direction:column;gap:12px}
+.lab{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:8px}
+.lab input{padding:10px 12px;border-radius:10px;border:1px solid #e6e9ef;background:#fff;outline:none;font-size:15px}
+.lab input:focus{box-shadow:0 4px 14px rgba(37,99,235,0.12);border-color:var(--accent)}
+
+.btn{margin-top:6px;padding:12px;border-radius:10px;border:0;background:linear-gradient(90deg,var(--accent),#1e40af);color:#fff;font-weight:600;font-size:15px;cursor:pointer}
+.btn:hover{transform:translateY(-1px);transition:transform .12s ease}
+
+.links{display:flex;justify-content:space-between;margin-top:8px;font-size:14px}
+.links a{color:var(--accent);text-decoration:none}
+.small{font-size:13px;color:var(--muted);margin-top:8px}
